@@ -1,0 +1,17 @@
+{
+  "name": "test-packet",
+  "ver": "1.0.0",
+  "targets": [
+    "./examples/test-files/archive_this1/*.txt",
+    {
+      "path": "./examples/test-files/archive_this2/*",
+      "exclude": "*tmp"
+    }
+  ],
+  "packets": [
+    {
+      "name": "dependency-packet",
+      "ver": ">=1.0"
+    }
+  ]
+}
